@@ -1,0 +1,6 @@
+{
+  "name": "Bloom Theory",
+  "description": "Floral and elegant salon booking experience featuring an online gallery, pricing menu, real-time appointment calendar, and contact inquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
